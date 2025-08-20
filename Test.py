@@ -1,6 +1,0 @@
-print("hello world")
-print("HEY BRO")
-print("HEY BRO")
-print("HEY BRO")
-print("HEY BRO")
-print("HEY BRO")
